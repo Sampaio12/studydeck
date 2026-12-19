@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Menlo, Consolas, monospace">
+  <rect width="920" height="430" rx="14" fill="#0d1117"/>
+  <rect width="920" height="52" rx="14" fill="#161b22"/>
+  <circle cx="28" cy="26" r="7" fill="#f85149"/><circle cx="52" cy="26" r="7" fill="#d29922"/><circle cx="76" cy="26" r="7" fill="#3fb950"/>
+  <text x="460" y="33" fill="#e6edf3" font-size="16" text-anchor="middle">studydeck — real terminal output</text>
+  <text x="36" y="92" fill="#7ee787" font-size="17">$ studydeck init "Python Basics" &amp;&amp; studydeck import examples/cards.md</text>
+  <text x="36" y="120" fill="#e6edf3" font-size="15">Created deck 'Python Basics' in studydeck.json</text>
+  <text x="36" y="146" fill="#e6edf3" font-size="15">Imported 5 card(s), skipped 0 duplicate(s). Deck now has 5.</text>
+  <text x="36" y="186" fill="#7ee787" font-size="17">$ studydeck stats</text>
+  <text x="36" y="214" fill="#e6edf3" font-size="15">Cards: 9 | due today: 8 | new: 8 | learning: 1 | mature: 0</text>
+  <text x="36" y="240" fill="#e6edf3" font-size="15">reviews: 1 | lapses: 0 | avg ease: 2.50 | est. retention: 100%</text>
+  <text x="36" y="280" fill="#58a6ff" font-size="15">Forecast:</text>
+  <text x="36" y="306" fill="#e6edf3" font-size="15">  2026-12-19    8  ########</text>
+  <text x="36" y="332" fill="#e6edf3" font-size="15">  2026-12-20    1  #</text>
+  <text x="36" y="372" fill="#7ee787" font-size="17">$ studydeck review</text>
+  <text x="36" y="400" fill="#e6edf3" font-size="15">Q: What is a dictionary in Python?  →  Grade 5  →  next in 1 day(s)</text>
+</svg>
