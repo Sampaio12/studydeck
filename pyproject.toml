@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studydeck"
+version = "1.0.0"
+description = "Local flashcards with SM-2 spaced repetition — no account, no cloud, stdlib only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Marcelo Sampaio Rego" }]
+requires-python = ">=3.10"
+keywords = ["flashcards", "spaced-repetition", "sm-2", "anki", "study", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+]
+
+[project.scripts]
+studydeck = "studydeck.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["studydeck*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
